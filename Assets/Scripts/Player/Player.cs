@@ -12,15 +12,15 @@ public class Player : MonoBehaviour
 
     private void OnEnable()
     {
-        _collisionHandler.CollisionDetected += EndGame;
+        _collisionHandler.CollisionDetected += PassAway;
     }
 
     private void OnDisable()
     {
-        _collisionHandler.CollisionDetected -= EndGame;
+        _collisionHandler.CollisionDetected -= PassAway;
     }
 
-    private void FixedUpdate()
+    private void Update()
     {
         _playerMover.Rotate();
 
@@ -31,7 +31,7 @@ public class Player : MonoBehaviour
             _playerAtacker.Attack();
     }
 
-    private void EndGame()
+    private void PassAway()
     {
         GameOver?.Invoke();
     }

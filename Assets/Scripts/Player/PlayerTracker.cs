@@ -12,7 +12,7 @@ public class PlayerTracker : MonoBehaviour
         _position = transform.position;
     }
 
-    private void Update()
+    private void LateUpdate()
     {
         _position.x = _player.transform.position.x + _offset;
         transform.position = _position;

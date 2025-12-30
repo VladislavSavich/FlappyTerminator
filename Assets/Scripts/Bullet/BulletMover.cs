@@ -4,7 +4,6 @@ using UnityEngine;
 public class BulletMover : MonoBehaviour
 {
     [SerializeField] private float _speed;
-    [SerializeField] private bool _moveRight = true;
 
     private Vector2 _direction = Vector2.right;
     private Rigidbody2D _rigidbody;
