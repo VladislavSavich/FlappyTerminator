@@ -18,8 +18,6 @@ public class Atacker : MonoBehaviour
 
     private void OnDisable()
     {
-        StopCoroutine(AttackCooldown());
-
         if (_atackingCoroutine != null)
             StopCoroutine(_atackingCoroutine);
     }

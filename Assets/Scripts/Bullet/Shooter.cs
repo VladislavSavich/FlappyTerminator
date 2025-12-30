@@ -16,8 +16,8 @@ public class Shooter : MonoBehaviour
 
         if (bullet != null)
         {
-            BulletMover mover = bullet.GetComponent<BulletMover>();
-            mover.SetDirection(direction);
+            if (bullet.TryGetComponent<BulletMover>(out BulletMover mover))
+                mover.SetDirection(direction);
         }
     }
 }
